@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="URL-shortner">
+    <title>URL Shortner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>URL Shortener</h2>
+        <input type="text" id="longurl" placeholder="Enter URL to shortener">
+        <button onclick="shortenurl()">Shorten</button>
+
+        <div id="result">
+            <input  type="text" id="shorturl" readonly/>
+            <button onclick="copyToClipboard()">Copy</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
